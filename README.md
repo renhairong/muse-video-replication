@@ -1,3 +1,7 @@
+
+
+https://github.com/user-attachments/assets/caa19250-de29-45c5-b0dd-2e9c12ae1306
+
 # Muse Video Replication
 
 一个面向 Meta Muse Video 的视频复刻 Skill：先从参考片取证，再写可直接复制的生成提示词；拿到 Muse 成片后，按原片与成片的逐帧差异定向修订。
