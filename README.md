@@ -1,7 +1,3 @@
-
-
-https://github.com/user-attachments/assets/caa19250-de29-45c5-b0dd-2e9c12ae1306
-
 # Muse Video Replication
 
 一个面向 Meta Muse Video 的视频复刻 Skill：先从参考片取证，再写可直接复制的生成提示词；拿到 Muse 成片后，按原片与成片的逐帧差异定向修订。
@@ -86,7 +82,7 @@ python3 scripts/make_pair_sheet.py original.mp4 muse.mp4 -o comparison.jpg
 
 本案例是原片与 Muse 成片的并排对比视频，规格为 10 秒、1440 × 1280、24 fps；画面左侧为原片，右侧为 Muse 成片。它展示了如何在同一时间点检查人物构图、眼部细节、动作变化和整体连续性。此案例用于演示对照方法，不代表定量相似度结论。
 
-[![原片与 Muse 成片对比预览](examples/comparison_preview.jpg)](examples/12-11_original_vs_muse.mp4)
+https://github.com/user-attachments/assets/caa19250-de29-45c5-b0dd-2e9c12ae1306
 
 仓库内提示词结构详见 [`references/prompt-templates.md`](references/prompt-templates.md)；差异诊断流程详见 [`references/targeted-revision.md`](references/targeted-revision.md)。
 
