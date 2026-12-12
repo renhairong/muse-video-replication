@@ -50,6 +50,12 @@ cp -R references scripts "$HOME/.claude/skills/muse-video-replication/"
 
 重新打开 Claude Code 会话，然后运行 `/skills` 查看；可输入 `/muse-video-replication` 明确调用。也可以将同一 Skill 文件夹放入项目的 `.claude/skills/`，仅供该项目使用。
 
+## Muse 中使用提示
+
+- I2V 首帧驱动：先上传提示词包指定的首帧图，再粘贴对应提示词，也就是“图在前，文在后”。
+- T2V 纯文直出：直接粘贴纯文提示词；若需要原创脸，按提示词中的原创人物设定生成。
+- 分段视频：每段单独生成，使用该段对应的首帧和提示词；后续段沿用锁定的人物、穿搭、发型、场景与光线描述。
+
 ## 使用示例
 
 拆解参考视频并生成 Muse 提示词：
