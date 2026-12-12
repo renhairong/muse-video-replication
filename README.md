@@ -103,3 +103,7 @@ https://github.com/user-attachments/assets/caa19250-de29-45c5-b0dd-2e9c12ae1306
 - [Codex Skills 文档](https://learn.chatgpt.com/docs/build-skills?translationFallback=zh-Hans)
 - [WorkBuddy Skills 文档](https://indonesia.tencentcloud.com/document/product/1316/84503)
 - [Claude Code Skills 文档](https://code.claude.com/docs/en/skills)
+
+## 致谢
+
+感谢 Eric 大佬分享 Muse 视频 1:1 复刻方法论：[X 原文](https://x.com/LiEvancool/status/2129942885785325971?s=20)
