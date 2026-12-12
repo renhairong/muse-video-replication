@@ -90,6 +90,12 @@ python3 scripts/make_pair_sheet.py original.mp4 muse.mp4 -o comparison.jpg
 
 https://github.com/user-attachments/assets/caa19250-de29-45c5-b0dd-2e9c12ae1306
 
+### 逐帧对比图参考
+
+示例按同一时间点将原片与 Muse 画面左右配对，帧头标注 `ORIG` / `MUSE` 和时间，红线分隔两侧。此图每行展示 4 组；常规对比图默认每行 5 组，可按显示宽度调整。
+
+![逐帧原片与 Muse 对比网格示例](https://github.com/user-attachments/assets/3aceb6dd-cc67-46aa-99b2-80593b770b10)
+
 仓库内提示词结构详见 [`references/prompt-templates.md`](references/prompt-templates.md)；差异诊断流程详见 [`references/targeted-revision.md`](references/targeted-revision.md)。
 
 ## 平台文档
