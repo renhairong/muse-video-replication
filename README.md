@@ -84,8 +84,6 @@ python3 scripts/make_pair_sheet.py original.mp4 muse.mp4 -o comparison.jpg
 
 [![原片与 Muse 成片对比预览](examples/comparison_preview.jpg)](examples/12-11_original_vs_muse.mp4)
 
-[打开完整对比视频](examples/12-11_original_vs_muse.mp4)
-
 仓库内提示词结构详见 [`references/prompt-templates.md`](references/prompt-templates.md)；差异诊断流程详见 [`references/targeted-revision.md`](references/targeted-revision.md)。
 
 ## 平台文档
