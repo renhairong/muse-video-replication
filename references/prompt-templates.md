@@ -4,7 +4,7 @@ Use the matching structure below in the given order. Preserve the headings and r
 
 ## Direction wording rule
 
-For every directional gesture, identify the **screen side from the viewer's perspective** and, when the source makes it clear, the character's **anatomical side** as separate labels. Example: `抬起观众视角画面右侧的手（人物自身左手），从画面右边缘移向右耳后`; do not write only `右手`. For mirrored selfies or ambiguous footage, do not guess anatomical laterality: use screen-side wording plus a path/contact point, and explicitly prohibit horizontal mirroring or switching sides when relevant. Keep this convention in the action timeline, camera/composition notes, and negative constraints.
+For every directional gesture, identify the **screen side from the viewer's perspective** and, when the source makes it clear, the character's **anatomical side** as separate labels. Example: `抬起观众视角画面右侧的手（人物自身左手），从画面右边缘移向右耳后`; do not write only `右手`. If anatomical laterality, mirroring, or another interpretation is uncertain, omit that detail and describe only the supported screen-side path/contact point. Do not include uncertainty statements, caveats, or analysis notes in generation prompts; keep useful evidence limits in the separate breakdown. Keep this convention in the action timeline, camera/composition notes, and negative constraints.
 
 ## 微生理档 — close-up, portrait, selfie, one shot
 
@@ -17,7 +17,7 @@ Target length: 1,200–3,500 Chinese characters unless the user gives another de
 【开场构图与机位运镜】
 {设备定位：手机前置固定支架 / 手持轻呼吸漂移}，全程不切镜、不使用数字变焦。
 开场构图锚点：头顶位于画高 {X%}，双眼连线在画高 {Y1%} 到 {Y2%}，左眼约画宽 {X1%}、右眼约画宽 {X2%}，肩线在画高 {S%}。
-中后段位移：{标明第 T 秒头顶/眼线变化，写清是相机物理推进还是人自身前后移动；不确定则注明}。
+中后段位移：{标明第 T 秒头顶/眼线变化；只写画面可确认的构图变化与对应动作}。
 
 【人物骨相、肤质与恒定锚点】
 {若脸部可见：按证据写成年年龄段、脸型/下颌/下巴、眉形、眼型/眼睑/瞳色/眼距、鼻梁/鼻尖、唇形/唇色、肤质/妆容、发型/发色/长度/刘海；不只写“成年女性”，不补入无依据身份特征。若参考里没有脸、但成片需要脸：写出具体且连贯的原创面貌设定，并注明这是生成设定，不是对原片面貌的还原}。
