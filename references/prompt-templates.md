@@ -4,7 +4,7 @@ Use the matching structure below in the given order. Preserve the headings and r
 
 ## Direction wording rule
 
-For every directional gesture, identify the **screen side from the viewer's perspective** and, when the source makes it clear, the character's **anatomical side** as separate labels. Example: `抬起观众视角画面右侧的手（人物自身左手），从画面右边缘移向右耳后`; do not write only `右手`. If anatomical laterality, mirroring, or another interpretation is uncertain, omit that detail and describe only the supported screen-side path/contact point. Do not include uncertainty statements, caveats, or analysis notes in generation prompts; keep useful evidence limits in the separate breakdown. Keep this convention in the action timeline, camera/composition notes, and negative constraints.
+For every hand action, identify the screen side from the viewer's perspective and map it to anatomical side from body orientation: when facing the camera, viewer-right is the character's left and viewer-left the character's right; when facing away, viewer-right is the character's right and viewer-left the character's left. Example: `抬起观众视角画面右侧的手（人物自身左手），从画面右边缘移向右耳后`; do not write only `右手`. Write both labels together, e.g. `观众视角画面右侧的手（人物自身的左手）`. If body orientation cannot be established, omit the anatomical label. Keep the nonacting hand still unless the source shows it moving. Do not include uncertainty statements, caveats, or analysis notes in generation prompts; keep useful evidence limitations in the separate breakdown. Keep this convention in the action timeline, camera/composition notes, and negative constraints.
 
 ## 微生理档 — close-up, portrait, selfie, one shot
 
@@ -29,7 +29,7 @@ Target length: 1,200–3,500 Chinese characters unless the user gives another de
 【逐秒微动作时间轴】
 0.00–{t1} 秒｜{节拍名}：{起始眼神落点、呼吸微伏与静止留白}。
 {t1}–{t2} 秒｜{节拍名}：{按眼球先动 -> 眼皮慢半拍 -> 头部跟转 -> 发丝滞后写动作；没有发生的动作不添加}。
-{t2}–{t3} 秒｜{节拍名}：{手部从哪一侧入画、画面方向及可确认的人物左右手、移动路径/接触点/表情转折，写明眨眼时间和方向}。
+{t2}–{t3} 秒｜{节拍名}：{写清动作手的观众视角画面侧及映射后的人物自身左右手、从哪一侧入画、移动路径/接触点/表情转折和眨眼时间；另一只手保持静止，除非原片显示它也在动作}。
 {t3}–{dur} 秒｜{收尾定格}：{最终视线余势与平稳收尾}。
 
 【声音与连续性】
@@ -60,8 +60,8 @@ Target length: 500–1,200 Chinese characters per segment unless the user specif
 {一镜到底或在精确第 X.XX 秒硬切；全身镜写清头顶与脚底是否完整入画；实时 1 倍速无慢放}。
 
 【分段节拍时间轴】
-- 0.00–{t1} 秒：{强动词描述重心移动、标清画面侧与可确认的人物左右手、手臂/腰胯/步伐轨迹与视线}。
-- {t1}–{t2} 秒：{核心卡点爆发、转身甩发或切镜/换装动作，动作有方向时标清画面侧和人物左右手}。
+- 0.00–{t1} 秒：{强动词描述重心移动，标清动作手的观众视角画面侧及映射后的人物自身左右手、手臂/腰胯/步伐轨迹与视线；未动作的手保持静止}。
+- {t1}–{t2} 秒：{核心卡点爆发、转身甩发或切镜/换装动作；手部动作标清画面侧和映射后的人物自身左右手，另一只手保持静止除非原片显示其动作}。
 - {t2}–{t3} 秒：{物理惯性回落、衣摆与发丝随动；保持动作发生在同一侧或说明切换依据}。
 - {t3}–{dur} 秒：{定格姿势与表情收尾}。
 
